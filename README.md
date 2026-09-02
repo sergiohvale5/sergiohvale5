@@ -41,7 +41,7 @@ Também venho aprofundando meus estudos em **Node.js**, **React com TypeScript**
 
 ## 🚀 Projetos em destaque
 
-🔹 Interface Html e React responsivas
+🔹 Interface React responsivas
 🔹 Aplicações Full Stack com React + Node.js
 🔹 Sistemas integrados com SQLite
 🔹 Sistemas com CRUD completo
