@@ -1,6 +1,6 @@
 # Olá 👋, eu sou Sérgio Henrique
 
-🚀 **Desenvolvedor Full Stack em formação | Focado em JavaScript, Node.js e React**
+🚀 **Desenvolvedor Full Stack em formação | Focado em JavaScript/Typescript, Node.js e React**
 🇧🇷 Brasil
 
 Atualmente estudo e desenvolvo aplicações web completas, criando interfaces modernas no frontend e APIs robustas no backend.
