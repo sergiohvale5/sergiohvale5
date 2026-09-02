@@ -25,10 +25,10 @@ Também venho aprofundando meus estudos em **Node.js**, **React com TypeScript**
 
 ![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge\&logo=node.js)
 ![Express](https://img.shields.io/badge/Express-000?style=for-the-badge\&logo=express)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge\&logo=postgresql)
 ![SQLite](https://img.shields.io/badge/SQLite-000?style=for-the-badge\&logo=sqlite)
 ![SQL](https://img.shields.io/badge/SQL-000?style=for-the-badge\&logo=mysql)
 ![REST API](https://img.shields.io/badge/REST_API-000?style=for-the-badge\&logo=fastapi)
-
 ### Ferramentas
 
 ![Git](https://img.shields.io/badge/Git-000?style=for-the-badge\&logo=git)
